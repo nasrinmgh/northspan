@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Site Walk | Northspan Commercial</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  
+</head>
+<body data-root="../" data-page="site-walk">
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div id="site-header"></div>
+  <div id="site-drawer-host"></div>
+  <div class="wrapper wrapper--plain">
+    <main id="main" class="page-shell">
+
+      <div class="container">
+        <div class="page-hero">
+          <p class="eyebrow">Field coordination</p>
+          <h1>Schedule a site walk</h1>
+          <p>Pick a date window and site address. Optional photo notes stay in your browser via FileReader - nothing is uploaded.</p>
+        </div>
+        <form id="site-walk-form" class="card-panel wizard" novalidate>
+          <div class="field"><label for="dateWindow">Date window</label><input id="dateWindow" name="dateWindow" placeholder="Week of Mar 10, mornings preferred"></div>
+          <div class="field"><label for="address">Site address</label><input id="address" name="address" placeholder="Street, city, state"></div>
+          <div class="field"><label for="projectType">Project type</label>
+            <select id="projectType" name="projectType">
+              <option value="">Select</option>
+              <option>Office</option>
+              <option>Retail</option>
+              <option>Healthcare</option>
+              <option>Education</option>
+              <option>Hospitality</option>
+              <option>Industrial / Warehouse</option>
+              <option>Tenant Improvement</option>
+            </select>
+          </div>
+          <div class="field"><label for="note">Notes</label><textarea id="note" name="note" placeholder="Access constraints, safety orientation, contacts on site."></textarea></div>
+          <div class="field"><label for="photo">Optional site photo</label><input id="photo" name="photo" type="file" accept="image/*"><p class="field-hint">Local only. Max 2.5MB.</p>
+            <img id="photo-preview" class="photo-preview" alt="Selected photo preview" hidden>
+          </div>
+          <button type="submit" class="btn btn--primary">Request site walk</button>
+        </form>
+      </div>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+  <div id="bottom-nav"></div>
+  <script src="../js/storage.js"></script>
+  <script src="../js/site.js"></script>
+  <script src="../js/site-walk.js"></script>
+</body>
+</html>

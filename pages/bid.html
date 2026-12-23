@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Bid Intake Wizard | Northspan Commercial</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  
+</head>
+<body data-root="../" data-page="bid">
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div id="site-header"></div>
+  <div id="site-drawer-host"></div>
+  <div class="wrapper wrapper--plain">
+    <main id="main" class="page-shell">
+
+      <div class="container">
+        <div class="page-hero">
+          <p class="eyebrow">Signature tool</p>
+          <h1>Bid Intake Wizard</h1>
+          <p>Walk a commercial scope from type to printable summary. Data stays in your browser under northspan_bids. Promo: SPAN10.</p>
+        </div>
+        <form id="bid-wizard" class="wizard card-panel" novalidate>
+          <div id="wizard-dots" class="wizard-steps"></div>
+
+          <div class="wizard-pane is-active" data-step="1">
+            <h2 class="display tracking-tight" style="font-size:1.35rem;margin-bottom:1rem">Project type</h2>
+            <div id="type-chips" class="chip-row"></div>
+          </div>
+
+          <div class="wizard-pane" data-step="2">
+            <h2 class="display tracking-tight" style="font-size:1.35rem;margin-bottom:1rem">Delivery method</h2>
+            <div id="delivery-chips" class="chip-row"></div>
+          </div>
+
+          <div class="wizard-pane" data-step="3">
+            <h2 class="display tracking-tight" style="font-size:1.35rem;margin-bottom:1rem">Size &amp; timeline</h2>
+            <p class="field-hint" style="margin-bottom:0.75rem">Size band (SF)</p>
+            <div id="size-chips" class="chip-row" style="margin-bottom:1.25rem"></div>
+            <p class="field-hint" style="margin-bottom:0.75rem">Timeline window</p>
+            <div id="timeline-chips" class="chip-row"></div>
+          </div>
+
+          <div class="wizard-pane" data-step="4">
+            <h2 class="display tracking-tight" style="font-size:1.35rem;margin-bottom:1rem">Budget &amp; location</h2>
+            <div id="budget-chips" class="chip-row" style="margin-bottom:1.25rem"></div>
+            <div class="field"><label for="city">City</label><input id="city" name="city" autocomplete="address-level2"></div>
+            <div class="field"><label for="state">State</label><input id="state" name="state" value="CO" maxlength="2"></div>
+          </div>
+
+          <div class="wizard-pane" data-step="5">
+            <h2 class="display tracking-tight" style="font-size:1.35rem;margin-bottom:1rem">Scope chips</h2>
+            <div id="scope-chips" class="chip-row"></div>
+          </div>
+
+          <div class="wizard-pane" data-step="6">
+            <h2 class="display tracking-tight" style="font-size:1.35rem;margin-bottom:1rem">Contact</h2>
+            <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name"></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" autocomplete="tel"></div>
+            <div class="field"><label for="company">Company</label><input id="company" name="company"></div>
+            <div class="field"><label for="promo">Promo code</label><input id="promo" name="promo" placeholder="SPAN10"></div>
+            <div class="field"><label for="notes">Notes</label><textarea id="notes" name="notes"></textarea></div>
+          </div>
+
+          <div class="wizard-pane" data-step="7">
+            <h2 class="display tracking-tight" style="font-size:1.35rem;margin-bottom:1rem">Review</h2>
+            <div id="review-summary"></div>
+          </div>
+
+          <div class="wizard-actions">
+            <button type="button" class="btn btn--ghost" id="btn-back">Back</button>
+            <button type="button" class="btn btn--primary" id="btn-next">Continue</button>
+            <button type="button" class="btn btn--primary" id="btn-submit" style="display:none">Submit bid</button>
+            <button type="button" class="btn btn--outline" id="btn-print">Print summary</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+  <div id="bottom-nav"></div>
+  <script src="../js/storage.js"></script>
+  <script src="../js/site.js"></script>
+  <script src="../js/bid.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Project Portal | Northspan Commercial</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  
+</head>
+<body data-root="../" data-page="portal">
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div id="site-header"></div>
+  <div id="site-drawer-host"></div>
+  <div class="wrapper wrapper--plain">
+    <main id="main" class="page-shell">
+
+      <div class="container" id="portal-dashboard">
+        <div class="page-hero" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;align-items:flex-end">
+          <div>
+            <p class="eyebrow">Project desk</p>
+            <h1>Portal</h1>
+            <p id="portal-session">Checking session...</p>
+          </div>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+            <button type="button" class="btn btn--outline" id="portal-logout">Sign out</button>
+            <button type="button" class="btn btn--ghost" id="reset-demo">Reset Demo</button>
+          </div>
+        </div>
+        <div class="portal-grid">
+          <div class="card-panel">
+            <h2 class="display tracking-tight" style="font-size:1.25rem;margin-bottom:1rem">Delivery timeline</h2>
+            <ul class="timeline" id="portal-timeline"></ul>
+          </div>
+          <div class="card-panel">
+            <h2 class="display tracking-tight" style="font-size:1.25rem;margin-bottom:1rem">Messages</h2>
+            <div id="portal-messages" class="portal-list" style="margin-bottom:1rem"></div>
+            <form id="portal-msg-form">
+              <div class="field"><label for="message">New message</label><textarea id="message" name="message" rows="3"></textarea></div>
+              <button type="submit" class="btn btn--primary">Send (local)</button>
+            </form>
+          </div>
+          <div class="card-panel">
+            <h2 class="display tracking-tight" style="font-size:1.25rem;margin-bottom:1rem">Bid history</h2>
+            <div id="portal-bids" class="portal-list"></div>
+          </div>
+          <div class="card-panel">
+            <h2 class="display tracking-tight" style="font-size:1.25rem;margin-bottom:1rem">RFI list</h2>
+            <div id="portal-rfis" class="portal-list"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+  <div id="bottom-nav"></div>
+  <script src="../js/storage.js"></script>
+  <script src="../js/site.js"></script>
+  <script src="../js/portal.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+/* Northspan Commercial - design tokens (industrial concrete + charcoal) */
+:root {
+  --c-bg: #f5f5f5;
+  --c-bg-alt: #eeeeee;
+  --c-text: #171717;
+  --c-text-muted: #525252;
+  --c-text-soft: #737373;
+  --c-accent: #334155;
+  --c-accent-soft: rgba(51, 65, 85, 0.12);
+  --c-charcoal: #0f0f0f;
+  --c-charcoal-card: #1a1a1a;
+  --c-charcoal-mid: #111111;
+  --c-border: rgba(0, 0, 0, 0.1);
+  --c-border-light: rgba(255, 255, 255, 0.1);
+  --c-white: #ffffff;
+  --c-gray-300: #d4d4d4;
+  --c-gray-400: #a3a3a3;
+  --c-gray-500: #737373;
+  --c-gray-600: #525252;
+
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "Segoe UI Mono", monospace;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  --radius-sm: 2px;
+  --radius: 4px;
+  --radius-md: 6px;
+
+  --z-footer: 1;
+  --z-wrapper: 10;
+  --z-nav: 50;
+  --z-drawer: 80;
+  --z-bottom-nav: 60;
+  --z-toast: 100;
+  --z-lightbox: 200;
+  --z-noise: 9000;
+  --z-loader: 10000;
+
+  --nav-h: 5.5rem;
+  --bottom-nav-h: 4rem;
+  --max-w: 1400px;
+  --max-w-wide: 1600px;
+  --tracking-tight: -0.04em;
+  --tracking-wide: 0.2em;
+  --tracking-widest: 0.3em;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --focus-ring: 0 0 0 2px var(--c-bg), 0 0 0 4px var(--c-accent);
+}

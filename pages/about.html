@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>About | Northspan Commercial</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  
+</head>
+<body data-root="../" data-page="about">
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div id="site-header"></div>
+  <div id="site-drawer-host"></div>
+  <div class="wrapper wrapper--plain">
+    <main id="main" class="page-shell">
+
+      <div class="container">
+        <div class="page-hero">
+          <p class="eyebrow">Firm</p>
+          <h1>Family-rooted commercial GC</h1>
+          <p>Small enough to care. Structured enough to deliver complex commercial and light industrial builds across the Front Range.</p>
+        </div>
+        <div class="two-col" style="margin-bottom:3rem;align-items:center">
+          <img src="../assets/img/about-crew.jpg" alt="Northspan crew on site" style="border-radius:4px;width:100%;aspect-ratio:4/3;object-fit:cover">
+          <div class="prose">
+            <p>Northspan Commercial started in Denver in 2006. We grew from tenant improvements into ground-up commercial shells, education additions, and light industrial work.</p>
+            <p>Today the firm is led by Dana Reyes (Principal) and Jordan Blake (Operations). The culture is calm, precise, and allergic to fluff.</p>
+          </div>
+        </div>
+        <div class="impact-strip" style="margin-bottom:3rem">
+          <div class="impact-item"><div class="impact-item__num" data-count="2006">2006</div><div class="impact-item__label">Established</div></div>
+          <div class="impact-item"><div class="impact-item__num" data-count="140">0</div><div class="impact-item__label">Projects theater</div></div>
+          <div class="impact-item"><div class="impact-item__num" data-count="3">0</div><div class="impact-item__label">ISO demo marks</div></div>
+          <div class="impact-item"><div class="impact-item__num" data-count="18">0</div><div class="impact-item__label">Avg trades coordinated</div></div>
+        </div>
+        <h2 class="display tracking-tight" style="font-size:1.75rem;margin-bottom:1.5rem">Principals</h2>
+        <div class="principal-grid" style="margin-bottom:3rem">
+          <article class="principal-card">
+            <img src="../assets/img/principal-reyes.jpg" alt="Dana Reyes">
+            <div class="principal-card__body">
+              <h3>Dana Reyes</h3>
+              <p class="principal-card__role">Principal</p>
+              <p>Sets pursuit strategy and owner communication. Background in commercial CM and interiors delivery.</p>
+            </div>
+          </article>
+          <article class="principal-card">
+            <img src="../assets/img/principal-blake.jpg" alt="Jordan Blake">
+            <div class="principal-card__body">
+              <h3>Jordan Blake</h3>
+              <p class="principal-card__role">Operations</p>
+              <p>Owns field systems, schedule discipline, and trade coordination from mobilize to punch.</p>
+            </div>
+          </article>
+        </div>
+        <div class="two-col">
+          <img src="../assets/img/office-blake.jpg" alt="1840 Blake Street office exterior" style="border-radius:4px;width:100%;aspect-ratio:16/9;object-fit:cover">
+          <div>
+            <h2 class="display tracking-tight" style="font-size:1.5rem;margin-bottom:0.75rem">Denver office</h2>
+            <p class="prose">1840 Blake Street, Suite 400, Denver, CO 80202. Hours Mon-Fri 7:30am-5pm. Bids and site walks by appointment.</p>
+            <p style="margin-top:1.25rem"><a class="btn btn--primary" href="contact.html">Contact</a></p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+  <div id="bottom-nav"></div>
+  <script src="../js/storage.js"></script>
+  <script src="../js/site.js"></script>
+  <script src="../vendor/gsap.min.js"></script>
+  <script src="../vendor/ScrollTrigger.min.js"></script>
+  <script>
+    (function () {
+      if (typeof gsap === "undefined") return;
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      gsap.registerPlugin(ScrollTrigger);
+      document.querySelectorAll("[data-count]").forEach(function (el) {
+        var target = parseInt(el.getAttribute("data-count"), 10) || 0;
+        if (reduce) {
+          el.textContent = String(target);
+          return;
+        }
+        var obj = { val: 0 };
+        gsap.to(obj, {
+          val: target,
+          duration: 1.4,
+          ease: "power2.out",
+          scrollTrigger: { trigger: el, start: "top 90%" },
+          onUpdate: function () {
+            el.textContent = Math.round(obj.val).toLocaleString();
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
